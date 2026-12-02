@@ -1,0 +1,10 @@
+=======================================================
+DATA QUALITY REPORT
+File: sales.csv   Date: 2026-12-02
+=======================================================
+Rows: 500 | Columns: 4
+Missing values: product 3, price 12
+Duplicates: 7 | Negative values: price 2
+Good rows: 476 of 500
+Quality score: 95.2% -> PASS  (threshold: above 95%)
+=======================================================
